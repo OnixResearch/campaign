@@ -17,6 +17,8 @@ mod envelope;
 mod exclusivity;
 mod fast_forward;
 mod freshness;
+/// Content-addressed frontier deduplication adapter bridging `choregraph` lineages to `campaign-core`.
+pub mod frontier_cas;
 mod headroom;
 mod identity;
 mod lineage;
@@ -38,6 +40,10 @@ pub use envelope::control_event_draft;
 pub use exclusivity::{PendingDraft, pending_control_draft};
 pub use fast_forward::validate_control_advance;
 pub use freshness::{CacheValidationRequest, validate_cache_against_history};
+pub use frontier_cas::{
+    CanonicalizationStageEnvelope, FrontierCasAdapterError, FrontierCasOutcome,
+    FrontierCasScheduler, LineageConvergenceEnvelope, LineageConvergenceEnvelopeDraft,
+};
 pub use headroom::control_capacity_reason_id;
 pub use identity::{
     branch_fact, derive_control_payload_id, derive_projection_binding, digest_from_id,

@@ -19,6 +19,8 @@ pub mod discipline;
 pub mod error;
 /// Public Campaign core API value.
 pub mod frontier;
+/// Content-addressed frontier deduplication scheduler and budget accounting.
+pub mod frontier_dedup;
 /// Public Campaign core API value.
 pub mod identity;
 /// Public Campaign core API value.
@@ -34,6 +36,12 @@ pub use error::{CampaignError, CampaignResult};
 pub use frontier::{
     FrontierState, KnownMoment, PayloadBinding, Settlement, StableDiscovery, apply_control_event,
     reconstruct,
+};
+/// Content-addressed frontier deduplication types.
+pub use frontier_dedup::{
+    FrontierBudgetAccounting, FrontierBudgetLimit, FrontierCasCandidate, FrontierCasCandidateSpec,
+    FrontierDedupDecision, FrontierDedupError, FrontierDedupIndex, FrontierEvaluationCost,
+    MergedFrontierEntry,
 };
 /// Public Campaign core API value.
 pub use identity::{DIGEST_LENGTH, FrameWriter, Id, IdKind, derive_id};
