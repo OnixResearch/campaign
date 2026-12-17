@@ -18,7 +18,7 @@ publish = false
 
 [workspace.dependencies]
 campaign-core = { path = "crates/campaign-core", default-features = false }
-choregraph-history = { git = "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git", rev = "b3e08e19750f53bdbcae970cdf58a47a791ed20b", default-features = false }
+choregraph-history = { git = "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git", rev = "b3e08e19750f53bdbcae970cdf58a47a791ed20b", default-features = false }
 blake3 = { version = "1.8.2", default-features = false }
 proptest = { version = "1.11.0", default-features = false, features = ["std"] }
 

@@ -5,7 +5,7 @@ let Constants = Contracts.constants in
   sources = [
     {
       id = "choregraph-history",
-      repository = "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      repository = "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       revision = "b3e08e19750f53bdbcae970cdf58a47a791ed20b",
       license = "AGPL-3.0-or-later",
       owner = "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
@@ -46,7 +46,7 @@ let Constants = Contracts.constants in
     },
     {
       id = "choregraph-machine",
-      repository = "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      repository = "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       revision = "0809c9f10ba48b8ae0192ab3a29ff4c5b335e56e",
       license = "AGPL-3.0-or-later",
       owner = "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
@@ -77,7 +77,7 @@ let Constants = Contracts.constants in
     },
     {
       id = "choregraph-branchable-history-design",
-      repository = "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      repository = "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       revision = "dc986f60ed99866df5509aff2d1ac0bec12fa940",
       license = "AGPL-3.0-or-later",
       owner = "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
@@ -334,7 +334,7 @@ let Constants = Contracts.constants in
     {
       id = "cairn-policy",
       repository = "https://github.com/OnixResearch/cairn",
-      revision = "5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b",
+      revision = "66c622e8049aa6d77bfe1e0a85fea7f80dcb0466",
       license = "MIT OR Apache-2.0",
       owner = "OnixResearch",
       adoption = 'vendored_copy,

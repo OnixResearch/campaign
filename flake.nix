@@ -8,7 +8,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     cairn = {
-      url = "github:OnixResearch/cairn/5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b";
+      url = "github:OnixResearch/cairn/66c622e8049aa6d77bfe1e0a85fea7f80dcb0466";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     octet = {
@@ -17,7 +17,7 @@
       inputs.rust-overlay.follows = "rust-overlay";
     };
     choregraph-history = {
-      url = "git+https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git?rev=b3e08e19750f53bdbcae970cdf58a47a791ed20b";
+      url = "git+https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git?rev=b3e08e19750f53bdbcae970cdf58a47a791ed20b";
       flake = false;
     };
   };

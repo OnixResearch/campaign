@@ -30,7 +30,7 @@ pub(crate) const RS_EXTENSION: &str = "rs";
 pub(crate) const CANONICAL_CAMPAIGN_URL: &str =
     "https://git.onix.computer/z2scC9MCm3pxk9mX4FEidRKabQ5LN.git";
 pub(crate) const OCTET_REVISION: &str = "890f424cd7b1b2015f39c0eb5747f1bd1e576028";
-pub(crate) const CAIRN_REVISION: &str = "5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b";
+pub(crate) const CAIRN_REVISION: &str = "66c622e8049aa6d77bfe1e0a85fea7f80dcb0466";
 pub(crate) const CAIRN_SOURCE_ROOT_ENV: &str = "CAIRN_POLICY_SOURCE_ROOT";
 pub(crate) const CHOREGRAPH_HISTORY_SOURCE_ENV: &str = "CHOREGRAPH_HISTORY_SOURCE";
 pub(crate) const CHOREGRAPH_HISTORY_MANIFEST: &str = "crates/choregraph-history/Cargo.toml";
@@ -96,9 +96,9 @@ pub(crate) const MEMBER_SOURCE_DIRECTORY: &str = "src";
 pub(crate) const LIBRARY_ROOT_FILE: &str = "src/lib.rs";
 
 pub(crate) const CAIRN_SOURCE_REFERENCE: &str =
-    "github:OnixResearch/cairn/5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b";
+    "github:OnixResearch/cairn/66c622e8049aa6d77bfe1e0a85fea7f80dcb0466";
 pub(crate) const CAIRN_SOURCE_NAR_HASH: &str =
-    "sha256-xYCzFUurU87B0BPKH9ns34nydx6eJVjTUVGb8GLi+to=";
+    "sha256-MkHf9IjSnlTQnTRlVrMZ7HMea0fRdJV9QYFd7rD4tUY=";
 
 pub(crate) const FORBIDDEN_DYLINT_TOKENS: &[&str] = &[
     "disabled_lints",
@@ -112,15 +112,15 @@ pub(crate) const FORBIDDEN_DYLINT_TOKENS: &[&str] = &[
 pub(crate) const VENDORED_CAIRN_POLICY_FILES: &[crate::model::VendoredFile] = &[
     crate::model::VendoredFile {
         path: "cairn-policy/contracts.ncl",
-        digest_blake3: "bc537dc32ff01fc9004dc032b78ad6fb5855c5c6f0158ecda219d5912b46619c",
+        digest_blake3: "535a946cff5ccc3b9dc99b2486c369d781020a658d210600ff0fdf5c9b1cc659",
     },
     crate::model::VendoredFile {
         path: "cairn-policy/default.ncl",
-        digest_blake3: "c3b5981d71789b04ff3a7567a84a7b1df29b5703dcb3a65e664143713e77a97e",
+        digest_blake3: "04a075e68d0dad44769172852af61129789f56e9b008e624bed2cc7d398e0225",
     },
     crate::model::VendoredFile {
         path: "cairn-policy/generated/cairn-policy.json",
-        digest_blake3: "7a67802377005c18ebded42899e7f564f5d87087b6c14ca70464b35886f340a9",
+        digest_blake3: "530da10ad3dce1a653de20f38aeee28d90d5d0924b3f5a1586b6e518cf9697c4",
     },
     crate::model::VendoredFile {
         path: "cairn-policy/lifecycle-store-contracts.ncl",

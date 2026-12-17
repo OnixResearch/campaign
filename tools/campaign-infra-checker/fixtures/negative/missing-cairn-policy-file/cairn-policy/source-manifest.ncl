@@ -1,25 +1,25 @@
 {
   source = {
     repository = "github:OnixResearch/cairn",
-    revision = "5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b",
-    flake_reference = "github:OnixResearch/cairn/5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b",
-    nar_hash = "sha256-xYCzFUurU87B0BPKH9ns34nydx6eJVjTUVGb8GLi+to=",
+    revision = "66c622e8049aa6d77bfe1e0a85fea7f80dcb0466",
+    flake_reference = "github:OnixResearch/cairn/66c622e8049aa6d77bfe1e0a85fea7f80dcb0466",
+    nar_hash = "sha256-MkHf9IjSnlTQnTRlVrMZ7HMea0fRdJV9QYFd7rD4tUY=",
   },
   copied_files = [
     {
       source_path = "cairn-policy/contracts.ncl",
       destination_path = "cairn-policy/contracts.ncl",
-      digest_blake3 = "bc537dc32ff01fc9004dc032b78ad6fb5855c5c6f0158ecda219d5912b46619c",
+      digest_blake3 = "535a946cff5ccc3b9dc99b2486c369d781020a658d210600ff0fdf5c9b1cc659",
     },
     {
       source_path = "cairn-policy/default.ncl",
       destination_path = "cairn-policy/default.ncl",
-      digest_blake3 = "c3b5981d71789b04ff3a7567a84a7b1df29b5703dcb3a65e664143713e77a97e",
+      digest_blake3 = "04a075e68d0dad44769172852af61129789f56e9b008e624bed2cc7d398e0225",
     },
     {
       source_path = "cairn-policy/generated/cairn-policy.json",
       destination_path = "cairn-policy/generated/cairn-policy.json",
-      digest_blake3 = "7a67802377005c18ebded42899e7f564f5d87087b6c14ca70464b35886f340a9",
+      digest_blake3 = "530da10ad3dce1a653de20f38aeee28d90d5d0924b3f5a1586b6e518cf9697c4",
     },
     {
       source_path = "cairn-policy/lifecycle-store-contracts.ncl",

@@ -5,7 +5,7 @@
 Campaign selects the published Choregraph source at this full immutable revision:
 
 - Repository: `rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF`
-- Read-only Git adapter: `https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git`
+- Read-only Git adapter: `https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git`
 - Revision: `b3e08e19750f53bdbcae970cdf58a47a791ed20b`
 - Package: `choregraph-history`, version `0.1.0`
 - Canonical event version: `HISTORY_EVENT_VERSION_V1`, value `1`
@@ -21,7 +21,7 @@ Its ancestors include `1dc26fe0a90336ee6a6774ae1af458f25bd8b36f`, which contains
 The following public-source command also fetched the exact revision:
 
 ```text
-nix flake metadata 'git+https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git?rev=b3e08e19750f53bdbcae970cdf58a47a791ed20b' --no-write-lock-file
+nix flake metadata 'git+https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git?rev=b3e08e19750f53bdbcae970cdf58a47a791ed20b' --no-write-lock-file
 ```
 
 The result named the requested revision and supplied a Nix store source.

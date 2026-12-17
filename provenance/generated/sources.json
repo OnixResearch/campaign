@@ -29,7 +29,7 @@
         "Pinned Git dependency under the workspace owner grant; the public AGPL-3.0-or-later license and notices are unchanged."
       ],
       "owner": "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
-      "repository": "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      "repository": "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       "retained_authority": "Choregraph owns immutable history, generic projection, identity, branch references, lineage selection, replay, merge envelopes, graph persistence, and effect authority. Campaign consumes only the published history contract.",
       "reviewed_files": [
         "crates/choregraph-history/Cargo.toml",
@@ -62,7 +62,7 @@
         "The original review recorded mechanisms but not files; reviewed_files were confirmed at this revision on 2026-09-25."
       ],
       "owner": "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
-      "repository": "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      "repository": "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       "retained_authority": "Machine admission, execution-graph semantics, proof claims, and replay remain in Choregraph.",
       "reviewed_files": [
         "crates/choregraph-core/src/lib.rs",
@@ -91,7 +91,7 @@
         "The original review recorded the design scope but not files; reviewed_files were confirmed at this revision on 2026-09-25."
       ],
       "owner": "OnixResearch (Choregraph workspace repository, rad:zL2ncTUeASVYwcoGkEXv9JKgGbAF)",
-      "repository": "https://git.onix.computer/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
+      "repository": "https://seed.radicle.garden/zL2ncTUeASVYwcoGkEXv9JKgGbAF.git",
       "retained_authority": "This revision is historical design provenance only; Choregraph owns every mechanism it describes.",
       "reviewed_files": [
         "cairn/changes/add-branchable-event-history/proposal.md",
@@ -353,7 +353,7 @@
         "cairn-policy/lifecycle-store-contracts.ncl",
         "cairn-policy/nominal-evidence-identities.ncl"
       ],
-      "revision": "5d5aa7dfc02e6cfd076a18c54b09954d23e29f2b"
+      "revision": "66c622e8049aa6d77bfe1e0a85fea7f80dcb0466"
     }
   ]
 }
